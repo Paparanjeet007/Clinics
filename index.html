@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedCare | Premium Multi-Specialty Clinic</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-heartbeat"></i> <span>MedCare</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#departments">Departments</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="themeToggle" title="Toggle Theme"><i class="fas fa-moon"></i></button>
+                <a href="#contact" class="btn-small">Appointment</a>
+            </div>
+            <div class="menu-mobile">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge">Welcome to MedCare</span>
+                <h1>Advanced Care for a <span>Healthier Life</span></h1>
+                <p>Experience world-class healthcare with our team of expert doctors. We provide modern treatments with a patient-first approach, ensuring your well-being is our top priority.</p>
+                <div class="hero-btns">
+                    <button class="btn-primary" onclick="bookWhatsApp()">
+                        <i class="fab fa-whatsapp"></i> Book Appointment
+                    </button>
+                    <button class="btn-outline" onclick="callNow()">
+                        <i class="fas fa-phone-alt"></i> Emergency Call
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong>15k+</strong>
+                        <span>Happy Patients</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>12+</strong>
+                        <span>Years Exp.</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>50+</strong>
+                        <span>Specialists</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=800" alt="Doctor">
+                    <div class="floating-card card-1">
+                        <i class="fas fa-check-circle"></i>
+                        <span>100% Trusted</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-clock"></i>
+                        <span>24/7 Support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Cards -->
+    <section class="info-boxes">
+        <div class="container grid-3">
+            <div class="info-box">
+                <i class="fas fa-user-md"></i>
+                <h3>Expert Doctors</h3>
+                <p>Our team consists of highly qualified and experienced medical professionals.</p>
+            </div>
+            <div class="info-box active">
+                <i class="fas fa-clock"></i>
+                <h3>Emergency Care</h3>
+                <p>We are available 24/7 for any medical emergencies and urgent care.</p>
+            </div>
+            <div class="info-box">
+                <i class="fas fa-microscope"></i>
+                <h3>Modern Lab</h3>
+                <p>Equipped with the latest technology for accurate and fast diagnosis.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container about-grid">
+            <div class="about-img">
+                <div class="experience-badge">
+                    <span>12+</span>
+                    <p>Years of Experience</p>
+                </div>
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800" alt="Clinic">
+            </div>
+            <div class="about-text">
+                <span class="subtitle">About Our Clinic</span>
+                <h2>We Are Dedicated To Your <span>Health & Wellness</span></h2>
+                <p>MedCare Clinic has been at the forefront of providing exceptional medical services. We combine advanced technology with compassionate care to ensure the best outcomes for our patients.</p>
+                <ul class="about-list">
+                    <li><i class="fas fa-check-circle"></i> Specialized treatment for chronic conditions</li>
+                    <li><i class="fas fa-check-circle"></i> State-of-the-art diagnostic equipment</li>
+                    <li><i class="fas fa-check-circle"></i> Affordable healthcare for all families</li>
+                    <li><i class="fas fa-check-circle"></i> Personalized care plans for every patient</li>
+                </ul>
+                <button class="btn-primary">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Our Services</span>
+                <h2>Comprehensive <span>Medical Solutions</span></h2>
+                <p>We provide a wide range of specialized treatments tailored to meet your unique health needs.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-stethoscope"></i></div>
+                    <h3>General Consultation</h3>
+                    <p>Comprehensive health checkups and personalized medical advice for all ages.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-kidneys"></i></div>
+                    <h3>Urology Care</h3>
+                    <p>Specialized treatment for kidney stones, prostate issues, and urinary tract problems.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-heart"></i></div>
+                    <h3>Cardiology</h3>
+                    <p>Advanced heart care, including ECG, stress tests, and hypertension management.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-bone"></i></div>
+                    <h3>Orthopedics</h3>
+                    <p>Expert care for joint pain, fractures, and sports-related musculoskeletal injuries.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-brain"></i></div>
+                    <h3>Neurology</h3>
+                    <p>Diagnosis and treatment of disorders related to the nervous system and brain.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-vial"></i></div>
+                    <h3>Lab Services</h3>
+                    <p>Fast and accurate blood tests, imaging, and other diagnostic procedures.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Banner -->
+    <section class="appointment-banner">
+        <div class="container banner-flex">
+            <div class="banner-text">
+                <h2>Looking for a Trusted Medical Specialist?</h2>
+                <p>Schedule your appointment today and take the first step towards better health.</p>
+            </div>
+            <div class="banner-btn">
+                <a href="#contact" class="btn-white">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Our Gallery</span>
+                <h2>Inside Our <span>Modern Facility</span></h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800" alt="Clinic Interior">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=400" alt="Medical Equipment">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&q=80&w=400" alt="Surgery Room">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1538108149393-fdfd81895907?auto=format&fit=crop&q=80&w=400" alt="Waiting Area">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1504813184591-0155e858c47f?auto=format&fit=crop&q=80&w=400" alt="Doctor Consultation">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Testimonials</span>
+                <h2>What Our <span>Patients Say</span></h2>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"The doctors here are incredibly professional and caring. The treatment for my kidney stone was painless and the recovery was very fast. Highly recommended!"</p>
+                    <div class="user-info">
+                        <img src="https://i.pravatar.cc/100?u=1" alt="Patient">
+                        <div>
+                            <h4>John Doe</h4>
+                            <span>Patient</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Modern equipment and a very clean environment. I've been coming here for a year and the staff always makes me feel comfortable and well-informed."</p>
+                    <div class="user-info">
+                        <img src="https://i.pravatar.cc/100?u=2" alt="Patient">
+                        <div>
+                            <h4>Sarah Wilson</h4>
+                            <span>Patient</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <span class="subtitle">Get In Touch</span>
+                <h2>Ready to <span>Book Your Visit?</span></h2>
+                <p>Fill out the form and our team will get back to you within 24 hours to confirm your appointment.</p>
+                
+                <div class="info-items">
+                    <div class="info-item">
+                        <i class="fas fa-location-dot"></i>
+                        <div>
+                            <h4>Our Location</h4>
+                            <p>123 Medical Plaza, Health City, India</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>info@medcare.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form id="appointmentForm" class="contact-form" onsubmit="sendForm(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" id="phone" placeholder="Your Phone" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Select Department</label>
+                        <select id="department">
+                            <option>General Consultation</option>
+                            <option>Urology</option>
+                            <option>Cardiology</option>
+                            <option>Orthopedics</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Your Message</label>
+                        <textarea id="message" placeholder="Describe your health concern..." rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary full-width">Book Appointment Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="logo">
+                    <i class="fas fa-heartbeat"></i> <span>MedCare</span>
+                </div>
+                <p>Providing excellence in healthcare for over 12 years. We are committed to delivering the best medical care to our community.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Our Services</h3>
+                <ul>
+                    <li><a href="#">Urology Care</a></li>
+                    <li><a href="#">Kidney Stone</a></li>
+                    <li><a href="#">General Checkup</a></li>
+                    <li><a href="#">Cardiology</a></li>
+                    <li><a href="#">Diagnostics</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Opening Hours</h3>
+                <ul class="hours">
+                    <li><span>Mon - Fri:</span> <span>09:00 AM - 08:00 PM</span></li>
+                    <li><span>Saturday:</span> <span>10:00 AM - 06:00 PM</span></li>
+                    <li><span>Sunday:</span> <span>Emergency Only</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 MedCare Multi-Specialty Clinic. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
